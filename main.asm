@@ -166,7 +166,7 @@ TIMER0_COMPA:
     POP R16
     RETI
 
-// Tabla para display de 7 segmentos (referencia) a
+// Tabla para display de 7 segmentos (referencia)
 disp7seg:
     .db 0b00111111 // 0
     .db 0b00000110 // 1
